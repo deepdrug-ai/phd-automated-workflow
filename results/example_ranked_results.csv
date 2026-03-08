@@ -1,0 +1,7 @@
+compound_id,smiles,active,score
+P003,c1ccccc1N,1,0.89
+P001,CCN,1,0.85
+P005,CN(C)C,1,0.81
+P002,CCO,0,0.30
+P004,CCCl,0,0.22
+P006,CC(=O)O,0,0.18
